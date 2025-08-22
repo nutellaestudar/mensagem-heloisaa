@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Mensagem Especial 💌</title>
+  <style>
+    body {
+      background: linear-gradient(270deg, #d4fc79, #96e6a1, #c9f7d7, #a8e6cf);
+      background-size: 800% 800%;
+      animation: gradientBG 15s ease infinite;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      max-width: 500px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    h1 {
+      color: #2e7d32;
+      font-size: 28px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    .heart {
+      font-size: 40px;
+      animation: pulse 1s infinite;
+      margin: 15px 0;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Oi Heloisaa 💕</h1>
+    <div class="heart">🤍</div>
+    <p>
+      Quero que você saiba que é muito importante pra mim, e eu estou muito preocupado com você, espero que fique melhor com essa mensagem de algum jeito 😊, sei que anda muito triste ultimamente, mas pode desabafar ou só se distrair fazendo algo comigo se quiser, eu tô sempre aqui pra você.<br><br>
+      Você é a garota mais forte que eu ja conheci, sei que vai passar por isso, vai ficar tudo bem, o futuro sempre reserva momentos bons pra gente, e eu sei que a gente terá muitos ainda, você terá, vai ficar tudo muito melhor, confia em mim 🤍.<br><br>
+      Não sei se tá vendo essa mensagem agora, mas caso tiver, boa noite e dorme com Deus 🙃.
+    </p>
+  </div>
+
+  <!-- Música de fundo -->
+  <audio autoplay loop>
+    <source src="COLE_AQUI_O_LINK_DIRETO_DO_MP3_DOWNLOAD" type="audio/mpeg">
+  </audio>
+
+  <!-- Confete -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script>
+    window.onload = () => {
+      confetti({
+        particleCount: 150,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
+    };
+  </script>
+</body>
+</html>
